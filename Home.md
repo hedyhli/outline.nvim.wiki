@@ -1,5 +1,10 @@
 Welcome to the the wiki!
 
-If this fork continues to be relevant, the "features"/"fixes" headings in the readme will no longer be feasible to document all the changes. When this happens I will move them to issues or discussions where users can subscribe to breaking changes.
+For now, tips and tricks are kept in the readme:
+https://github.com/hedyhli/outline.nvim#tips
 
-The wiki can be used to document more example configurations from the "recipes" section for which anyone can edit, when the recipes section becomes too big.
+Recipes, just as useful, are also in the readme:
+https://github.com/hedyhli/outline.nvim?tab=readme-ov-file#recipes
+
+Comparison of outline.nvim with related neovim plugins:
+https://github.com/hedyhli/outline.nvim?tab=readme-ov-file#related-plugins
